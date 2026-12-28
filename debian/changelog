@@ -1,0 +1,5 @@
+kernel-snap-ubuntu-modules (1.0) unstable; urgency=medium
+
+  * Initial release. Workaround for LP #2166502.
+
+ -- John Schmidt <john@schmidthaus.rocks>  Mon, 28 Dec 2026 12:25:00 -0700
