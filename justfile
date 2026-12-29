@@ -13,11 +13,11 @@ build:
 
 # Test-build the binary in a clean chroot
 test:
-    sbuild -d stonking {{export_dir}}/*.dsc
+    sbuild -d stonking $(ls -t {{export_dir}}/*.dsc | head -1)
 
 # Upload to the PPA
 upload:
-    dput {{ppa}} {{export_dir}}/*_source.changes
+    dput {{ppa}} $(ls -t {{export_dir}}/*_source.changes | head -1)
 
 clean:
     debclean --cleandebs
