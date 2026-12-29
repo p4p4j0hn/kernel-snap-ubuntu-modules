@@ -4,7 +4,7 @@ export_dir := env("GBP_EXPORT_DIR", env("HOME") + "/build")
 
 # Finalize changelog from git commits
 release version="":
-    gbp dch --release --distribution=stonking {{ if version != "" { "--new-version=" + version } else { "" } }}
+    gbp dch --release {{ if version != "" { "--new-version=" + version } else { "" } }}
 
 # Build signed source package into the export dir
 build:
