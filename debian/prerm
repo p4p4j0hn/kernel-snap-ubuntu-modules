@@ -1,6 +1,4 @@
 #!/bin/sh
 set -e
-if [ "$1" = remove ] || [ "$1" = purge ]; then
-  systemctl disable --now kernel-snap-ubuntu-modules.service || true
-fi
+#DEBHELPER#
 exit 0
