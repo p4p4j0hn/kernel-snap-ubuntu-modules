@@ -31,6 +31,3 @@ Once snapd fixes LP #2166502:
 
     dpkg-buildpackage -us -uc -b
 
-or without debhelper:
-
-    ./build-deb.sh
