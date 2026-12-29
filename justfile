@@ -3,8 +3,8 @@ ppa := "ppa:p4p4j0hn/ppa"
 export_dir := env("GBP_EXPORT_DIR", env("HOME") + "/build")
 
 # Finalize changelog from git commits
-release:
-    gbp dch --release --distribution=stonking
+release version="":
+    gbp dch --release --distribution=stonking {{ if version != "" { "--new-version=" + version } else { "" } }}
 
 # Build signed source package into the export dir
 build:
