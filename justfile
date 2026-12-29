@@ -21,4 +21,3 @@ upload:
 
 clean:
     debclean --cleandebs
-    rm -f {{export_dir}}/kernel-snap-ubuntu-modules_*
