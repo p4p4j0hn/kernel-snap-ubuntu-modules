@@ -1,2 +1,13 @@
-debroot/
+# Debian build artifacts
 *.deb
+*.dsc
+*.changes
+*.buildinfo
+*.build
+*.tar.gz
+*.tar.xz
+debian/.debhelper/
+debian/files
+debian/*.debhelper.log
+debian/*.substvars
+debian/kernel-snap-ubuntu-modules/
