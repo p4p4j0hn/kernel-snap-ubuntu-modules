@@ -1,0 +1,13 @@
+[Unit]
+Description=Symlink ubuntu module subtree from kernel snap (LP #2166502 workaround)
+After=snapd.service
+Wants=snapd.service
+Before=snap.lxd.daemon.service workshopd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/kernel-snap-ubuntu-modules.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

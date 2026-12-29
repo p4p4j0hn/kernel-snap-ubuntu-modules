@@ -1,8 +1,4 @@
 #!/bin/sh
 set -e
-if [ "$1" = configure ]; then
-  systemctl daemon-reload || true
-  systemctl enable kernel-snap-ubuntu-modules.service || true
-  systemctl start kernel-snap-ubuntu-modules.service || true
-fi
+#DEBHELPER#
 exit 0

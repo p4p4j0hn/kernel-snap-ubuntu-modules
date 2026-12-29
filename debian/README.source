@@ -1,0 +1,15 @@
+Building and uploading to the Launchpad PPA
+============================================
+
+Build the source package (signed with the maintainer key):
+
+    debuild -S -sa
+
+Upload to the PPA:
+
+    dput ppa:p4p4j0hn/ppa ../kernel-snap-ubuntu-modules_1.1_source.changes
+
+For another Ubuntu series, bump the version with a series suffix
+(for example 1.1~resolute1), set the changelog distribution to that
+series, and upload again. Launchpad rejects re-uploads of the same
+version to the same PPA.
