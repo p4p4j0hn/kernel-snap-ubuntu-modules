@@ -1,0 +1,14 @@
+Package: kernel-snap-ubuntu-modules
+Version: 1.0
+Section: admin
+Priority: optional
+Architecture: all
+Depends: systemd
+Maintainer: John Schmidt <john@schmidthaus.rocks>
+Description: Workaround for LP #2166502 (missing ubuntu module symlink)
+ snapd does not symlink the ubuntu/ module subtree from the kernel snap
+ into its writable drivers tree, so modules under ubuntu/dkms (zfs)
+ cannot be found by modprobe on kernel-snap systems. This package
+ installs a oneshot systemd service that creates the missing symlink
+ for the running kernel at boot, runs depmod, and loads zfs.
+ Remove the package once snapd fixes LP #2166502.
