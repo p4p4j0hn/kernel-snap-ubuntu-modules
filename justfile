@@ -1,5 +1,5 @@
-key := "9D34C49BD3AD4360094F5318729F6BE4A82641BC"
-ppa := "ppa:p4p4j0hn/ppa"
+key := env("DEBSIGN_KEYID")
+ppa := env("PPA")
 export_dir := env("GBP_EXPORT_DIR", env("HOME") + "/build")
 
 # Finalize changelog from git commits
